@@ -1,0 +1,9 @@
+{
+  "id": "display-manager",
+  "name": "OpenCreator Display Manager",
+  "official": false,
+  "author": "pappicio",
+  "description": "Switch between HelixScreen and GrumpyScreen using Klipper macros.",
+  "url": "https://github.com/pappicio/display-manager.git",
+  "note": "Requires Script Runner. Install Script Runner first. May impact printer performance. No support will be provided when running in SoC mode, including performance issues or MCU shutdowns."
+}

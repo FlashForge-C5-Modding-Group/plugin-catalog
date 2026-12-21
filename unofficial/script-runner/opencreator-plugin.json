@@ -1,0 +1,9 @@
+{
+  "id": "script-runner",
+  "name": "Script Runner",
+  "official": false,
+  "author": "pappicio",
+  "description": "Automatically runs user shell and Python scripts at startup in both SoC and Tunneled modes.",
+  "url": "https://github.com/pappicio/oc-script-runner.git",
+  "note": "Required by Touchscreen Server. Install this plugin first."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "printer-log-cleaner",
+  "name": "Printer Log Cleaner",
+  "official": false,
+  "author": "pappicio",
+  "description": "Automatically manages printer and system log files on Flashforge Creator 5. Runs daily through the OpenCreator Plugin Manager, clears active log files only when they exceed 50 MiB, and deletes rotated logs. Supports SOC and Tunneled modes.",
+  "url": "https://github.com/pappicio/printer-log-cleaner.git",
+  "note": "Cleanup runs once per calendar day. Manual plugin restart always forces cleanup, regardless of the daily execution marker. Runtime logs are stored in /tmp."
+}

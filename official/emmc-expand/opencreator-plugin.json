@@ -1,0 +1,15 @@
+{
+  "id": "emmc-expand",
+  "name": "eMMC expand",
+  "official": true,
+  "author": "OpenCreator",
+  "description": "For a bigger eMMC than stock: grows /usr/data to use all of it, when you run it. A stock-size eMMC is left alone.",
+  "url": "https://github.com/FlashForge-C5-Modding-Group/emmc-expand.git",
+  "requires": {
+    "modes": [
+      "soc",
+      "sbc"
+    ]
+  },
+  "note": "Installing it changes nothing. On the printer as root, sh /usr/data/opencreator/plugins/emmc-expand/bin/emmc-expand.sh reports what it would do; add --expand to expand. If it says so, reboot and run --expand again to finish."
+}

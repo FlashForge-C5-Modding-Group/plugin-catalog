@@ -1,0 +1,9 @@
+{
+  "id": "oc-filaman",
+  "name": "OpenCreator Filaman Connector",
+  "official": false,
+  "author": "MarkSau",
+  "description": "Installimg Filaman Moonraker component to connect Filaman to the Opencreator printer",
+  "url": "https://github.com/MarkSau/OC_Filaman_Plugin.git",
+  "note": "Requires Moonraker Plugin within Filaman. To Connect create the file oc_filaman.conf and add  [include oc_filaman.conf] to moonraker.conf. Please README on git"
+}
