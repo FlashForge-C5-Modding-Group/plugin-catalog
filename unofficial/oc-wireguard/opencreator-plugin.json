@@ -1,0 +1,8 @@
+{
+  "id": "oc-wireguard",
+  "name": "OpenCreator WireGuard",
+  "author": "pappicio",
+  "description": "WireGuard VPN running in the Creator 5 kernel (native modules and C daemon, about 115 KB of RAM): reach your printer from anywhere, also in tunneled mode (the SBC is reachable too). Users with QR codes and .conf files and 4 roles enforced by the firewall: viewer (live page with camera and print status only), operator (also pause/cancel, print history and reprint), full control (also Mainsail) and admin (also users and QR codes). Settings web page with admin login. Android app with WireGuard built in: https://github.com/pappicio/oc-remote-wg-android (APK in Releases).",
+  "url": "https://github.com/pappicio/oc-wireguard.git",
+  "note": "Needs static IPs on the printer (and on the SBC in tunneled mode), a public IP or DDNS name as Endpoint, and a UDP 51820 port forward on your router to the printer's IP. Settings page: http://<printer IP>:8792/ (also added to the Mainsail menu as 'OC WireGuard'); on the first visit you create the admin. In tunneled mode the installer sets up the small SBC part over SSH. Android app: scan the user's QR code in OC Remote WG, it opens the page that fits the user's role."
+}
