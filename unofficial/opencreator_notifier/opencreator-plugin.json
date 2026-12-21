@@ -1,7 +1,6 @@
 {
   "id": "opencreator_notifier",
   "name": "OpenCreator Notifier",
-  "official": false,
   "author": "pappicio",
   "description": "Multi-provider notification plugin for FlashForge Creator 5, powered by the Apprise notification engine. Supports Discord, Email (SMTP), Google Chat, Gotify, Matrix, Mattermost, Microsoft Teams, ntfy, Pushover, Slack, and Telegram. Features configurable notification services, Klipper macro monitoring, custom macros, and a web-based configuration interface.",
   "url": "https://github.com/pappicio/opencreator_notifier.git",

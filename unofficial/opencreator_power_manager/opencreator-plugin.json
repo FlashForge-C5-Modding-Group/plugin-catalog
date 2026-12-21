@@ -1,7 +1,6 @@
 {
   "id": "opencreator_power_manager",
   "name": "OpenCreator Power Manager",
-  "official": false,
   "author": "pappicio",
   "description": "Independent power management for smart plugs and devices, with printer-event automation, temperature thresholds, safety protections and energy tracking.",
   "url": "https://github.com/pappicio/opencreator_power_manager.git",

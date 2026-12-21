@@ -1,7 +1,6 @@
 {
   "id": "display-manager",
   "name": "OpenCreator Display Manager",
-  "official": false,
   "author": "pappicio",
   "description": "Switch between HelixScreen and GrumpyScreen using Klipper macros.",
   "url": "https://github.com/pappicio/display-manager.git",

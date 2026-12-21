@@ -1,7 +1,6 @@
 {
   "id": "emmc-expand",
   "name": "eMMC expand",
-  "official": true,
   "author": "OpenCreator",
   "description": "For a bigger eMMC than stock: grows /usr/data to use all of it, when you run it. A stock-size eMMC is left alone.",
   "url": "https://github.com/FlashForge-C5-Modding-Group/emmc-expand.git",

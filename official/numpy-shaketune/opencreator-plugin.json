@@ -1,7 +1,6 @@
 {
   "id": "numpy-shaketune",
   "name": "Shake&Tune (numpy only)",
-  "official": true,
   "author": "OpenCreator",
   "description": "Experimental. Klippain Shake&Tune (input shaper, belts, vibrations and axes map graphs) on the printer itself, using a numpy-only stand-in for matplotlib.",
   "url": "https://github.com/FlashForge-C5-Modding-Group/numpy-shaketune.git",

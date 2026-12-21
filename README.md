@@ -21,8 +21,8 @@ unofficial/
 - `unofficial/`: listed so they are easy to find. Nobody from OpenCreator has
   reviewed them.
 
-The folder name must match the manifest's `id`. The manifest's `official`
-field must match the folder: `true` in `official/`, `false` in `unofficial/`.
+The folder name must match the manifest's `id`. The folder decides whether a
+plugin is official, so manifests do not set `official`.
 
 ## Manifest
 
@@ -32,7 +32,6 @@ The catalog manifest has these keys:
 | --- | --- | --- |
 | `id` | yes | Plugin id, matching the folder name and the plugin's own manifest |
 | `name` | yes | Name shown by `oc-plugin search` and the marketplace |
-| `official` | yes | `true` in `official/`, `false` in `unofficial/` |
 | `author` | no | Who made the plugin |
 | `description` | no | One line on what it does |
 | `url` | yes | Git URL `oc-plugin install` clones |

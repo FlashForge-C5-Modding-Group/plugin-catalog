@@ -1,7 +1,6 @@
 {
   "id": "api-server",
   "name": "API Server",
-  "official": false,
   "author": "pappicio",
   "description": "Provides HTTP API endpoints for Creator 5 mode switching and synchronization with a remote Linux host.",
   "url": "https://github.com/pappicio/api-server.git",

@@ -1,7 +1,6 @@
 {
   "id": "opencreator-commander",
   "name": "OpenCreator Commander",
-  "official": false,
   "author": "pappicio",
   "description": "Advanced filesystem manager for FlashForge Creator 5, featuring file browsing, editing, an integrated SSH terminal, customizable interface settings, and read-only protection for critical system files.",
   "url": "https://github.com/pappicio/opencreator-commander.git",

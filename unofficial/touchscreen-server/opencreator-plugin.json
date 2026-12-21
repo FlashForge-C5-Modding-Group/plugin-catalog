@@ -1,7 +1,6 @@
 {
   "id": "touchscreen-server",
   "name": "Touchscreen Server",
-  "official": false,
   "author": "pappicio",
   "description": "Remote touchscreen access for GrumpyScreen and HelixScreen through a web browser.",
   "url": "https://github.com/pappicio/touchscreen-server-plugin.git",

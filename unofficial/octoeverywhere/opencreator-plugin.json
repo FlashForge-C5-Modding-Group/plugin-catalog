@@ -1,7 +1,6 @@
 {
   "id": "octoeverywhere",
   "name": "OctoEverywhere for OpenCreator",
-  "official": false,
   "author": "KidCe",
   "description": "OctoEverywhere remote access and cameras.",
   "url": "https://github.com/KidCe/opencreator-octoeverywhere.git",

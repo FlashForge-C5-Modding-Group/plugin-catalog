@@ -1,7 +1,6 @@
 {
   "id": "oc-cfg-sync",
   "name": "OpenCreator Config Sync",
-  "official": false,
   "author": "pappicio",
   "description": "Web compare (port 8791) of the SBC's Klipper config with the latest SoC config from opencreator-fs, by file, section and macro: tunnel-aware rules, line-by-line copy SoC to SBC, editing, warnings and backups.",
   "url": "https://github.com/pappicio/oc-cfg-sync.git",

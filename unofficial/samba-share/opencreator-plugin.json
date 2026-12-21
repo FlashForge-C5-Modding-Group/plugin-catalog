@@ -1,7 +1,6 @@
 {
   "id": "samba-share",
   "name": "Samba Share",
-  "official": false,
   "author": "pappicio",
   "description": "Provides network access to /usr/data through an SMB share.",
   "url": "https://github.com/pappicio/samba-share.git",

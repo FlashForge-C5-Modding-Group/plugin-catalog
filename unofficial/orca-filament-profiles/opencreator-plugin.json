@@ -1,7 +1,6 @@
 {
   "id": "orca-filament-profiles",
   "name": "Orca Filament Profiles",
-  "official": false,
   "author": "Xmister",
   "description": "Pick which OrcaSlicer filament preset each AFC material uses when Orca syncs filaments. Needs OrcaSlicer 2.5 or later.",
   "requires": {

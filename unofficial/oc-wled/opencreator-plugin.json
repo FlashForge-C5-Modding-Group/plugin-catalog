@@ -1,7 +1,6 @@
 {
   "id": "oc-wled",
   "name": "OpenCreator WLED",
-  "official": false,
   "author": "pappicio",
   "description": "Drives a WiFi WLED strip (any LED count, auto-detected) from the printer state on the Creator 5. White-to-red gradient while the hotend heats toward target, a bright glow that follows the carriage while printing (or a progress bar / tool colors), plus pause, complete, cancelled, cooldown, error and idle effects. Includes a settings web page with live strip preview and test buttons. Works in both SoC and tunneled mode.",
   "url": "https://github.com/pappicio/oc-wled.git",

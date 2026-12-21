@@ -1,7 +1,6 @@
 {
   "id": "opencreator-mdns",
   "name": "OpenCreator mDNS",
-  "official": false,
   "author": "pappicio",
   "description": "Gives the Creator 5 and the external Raspberry/Radxa used for tunneled mode stable mDNS names (opencreatorsoc.local and opencreatorsbc.local), so they find each other without hard-coded IPs. Installs and supervises Avahi on the Creator, can set up mDNS on the Raspberry over SSH in a single step, and automatically keeps remote_host (api-server) and creator_ip (klipper mode monitor) up to date when an IP changes.",
   "url": "https://github.com/pappicio/opencreator-mdns.git",
