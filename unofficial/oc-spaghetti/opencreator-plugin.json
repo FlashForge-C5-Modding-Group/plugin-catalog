@@ -1,0 +1,8 @@
+{
+  "id": "oc-spaghetti",
+  "name": "OC Spaghetti",
+  "author": "pappicio",
+  "description": "Print failure (spaghetti) detection on the Creator 5, from the printer camera: native C with the PrintGuard models (Standard and Light) on NCNN with MSA SIMD, no cloud and no Python. Runs only while printing, at the lowest CPU priority. Alert only, pause, pause and nozzles off after a timeout, cancel or custom G-code. Watched zone with 4 free corners on the live image, risk chart, history and alert snapshots. Can send its alerts, with photo and macro, through OpenCreator Notifier. Works in SoC and tunneled mode. Page in English and Italian.",
+  "url": "https://github.com/pappicio/oc-spaghetti.git",
+  "note": "Only one spaghetti detector can be installed: if Creator 5 AI (sep-ai) is there, the installer asks to remove it (its settings are kept), otherwise OC Spaghetti is not installed. Install it on the printer, also on tunneled printers, not on the SBC. Page: http://<printer IP>:8793/. Experimental: it can miss failures and give false alarms, start with 'Alert only'."
+}

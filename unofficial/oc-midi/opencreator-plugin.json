@@ -1,0 +1,8 @@
+{
+  "id": "oc-midi",
+  "name": "OpenCreator MIDI",
+  "author": "pappicio",
+  "description": "Plays MIDI files on the Creator 5's buzzer, from a web page (native C daemon, no extra packages): import, play, listen on the PC first, export, with volume, speed, transposition and channel for each file. Give a song its own Klipper macro, or let it play by itself when a print finishes, is cancelled or fails, or when Klipper starts. 'Clean for the buzzer' makes a loud, melody-only copy of any MIDI. 12 files included: Christmas and classic tunes, all traditional or public domain, and 4 short signals. Works in SoC and tunneled mode, with the macros kept in sync on both. Uses OpenCreator's own MIDI player in SoC mode, and its mixer in tunneled mode.",
+  "url": "https://github.com/pappicio/oc-midi.git",
+  "note": "Page: http://<printer IP>:8795/. The plugin writes midi.cfg and includes it at the end of my-printer.cfg (created if missing, with backups); uninstalling removes the include and midi.cfg, your MIDI files stay. New macros appear after a Klipper restart (button on the page). It never plays during a print. For tunneled mode the installer asks for the SBC and sets it up over SSH (the password is not stored); after that every change on the page goes to both by itself."
+}
