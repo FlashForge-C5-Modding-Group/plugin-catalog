@@ -1,0 +1,13 @@
+{
+  "id": "ace2k",
+  "name": "ACE 2 Pro with ace2k",
+  "author": "ni4223",
+  "description": "Use one Anycubic ACE 2 Pro with the open ace2k firmware. Early test version.",
+  "url": "https://github.com/ni4223/opencreator-plugin-ace2k.git",
+  "requires": {
+    "modes": [
+      "soc"
+    ]
+  },
+  "note": "Installing it doesn't flash the ACE. Read the README first, then flash it with oc-ace-firmware ace2k. You need the original firmware file, which isn't included. Flashing may void the ACE's warranty."
+}
