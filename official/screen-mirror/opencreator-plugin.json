@@ -4,6 +4,7 @@
   "author": "OpenCreator",
   "description": "See and touch the printer's screen from anywhere, through a link of your own. Off until you set one.",
   "url": "https://github.com/FlashForge-C5-Modding-Group/screen-mirror.git",
+  "install_on": "printer",
   "requires": {
     "modes": [
       "soc",

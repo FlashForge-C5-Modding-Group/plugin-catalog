@@ -36,6 +36,7 @@ The catalog manifest has these keys:
 | `description` | no | One line on what it does |
 | `url` | yes | Git URL `oc-plugin install` clones |
 | `requires` | no | `models`, `modes` and/or `memory_mb`, as in the plugin manifest |
+| `install_on` | no | `"printer"` for a plugin that runs on the printer's own board, also when it's tunneled. `oc-plugin` on the SBC then refuses it and says where to install it |
 | `note` | no | Anything to know before or after installing |
 | `ref` | no | Branch, tag or commit to install by default |
 
