@@ -2,6 +2,6 @@
   "id": "hello",
   "name": "Hello OpenCreator",
   "author": "OpenCreator",
-  "description": "Example plugin: a Klippy module, a macro and a Moonraker endpoint. The place to start when making a plugin.",
+  "description": "Example plugin: a Klippy module, a macro, a Moonraker endpoint and a touchscreen page. The place to start when making a plugin.",
   "url": "https://github.com/FlashForge-C5-Modding-Group/OpenCreator-Plugin-Example.git"
 }
