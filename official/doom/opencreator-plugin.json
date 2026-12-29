@@ -1,0 +1,8 @@
+{
+  "id": "doom",
+  "name": "DOOM",
+  "author": "Cartrigger",
+  "description": "The 1993 classic on HappyScreen, with touch controls and sound on the Creator 5's buzzer.",
+  "url": "https://github.com/FlashForge-C5-Modding-Group/DOOM-C5.git",
+  "note": "Needs HappyScreen 0.9.0 or newer. Downloads the free game Freedoom, 25 MB."
+}
