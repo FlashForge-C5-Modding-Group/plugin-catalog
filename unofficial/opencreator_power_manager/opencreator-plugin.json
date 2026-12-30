@@ -2,7 +2,7 @@
   "id": "opencreator_power_manager",
   "name": "OpenCreator Power Manager",
   "author": "pappicio",
-  "description": "Independent power management for smart plugs and devices, with printer-event automation, temperature thresholds, safety protections and energy tracking.",
+  "description": "Independent power management for smart plugs and devices, with printer-event automation, temperature thresholds, safety protections and energy tracking. Has its own page on HappyScreen (with the API Server plugin).",
   "url": "https://github.com/pappicio/opencreator_power_manager.git",
   "note": "Supports direct device control and multiple integrations. Each device has independent automation, triggers, ON/OFF actions and safety settings."
 }
