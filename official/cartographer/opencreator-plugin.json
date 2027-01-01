@@ -1,0 +1,13 @@
+{
+  "id": "cartographer",
+  "name": "Cartographer probe",
+  "author": "OpenCreator",
+  "description": "Fast bed meshes with a Cartographer V4 USB eddy probe, with the stock probe tapping the edges.",
+  "url": "https://github.com/FlashForge-C5-Modding-Group/opencreator-cartographer.git",
+  "requires": {
+    "modes": [
+      "soc"
+    ]
+  },
+  "note": "Needs a Cartographer V4 (USB) and a printed mount. Follow MOUNT.md and INSTALL.md in the repository."
+}
