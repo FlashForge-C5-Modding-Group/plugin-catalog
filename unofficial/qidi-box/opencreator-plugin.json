@@ -1,0 +1,11 @@
+{
+  "id": "qidi-box",
+  "name": "Qidi Box (AFC Direct Mode)",
+  "author": "JoGoPoGo",
+  "description": "4-slot AFC Direct Mode integration, dryer control, and HappyScreen calibration UI for the Qidi Box on Creator 5.",
+  "url": "https://github.com/JoGoPoGo/opencreator-qidi-box.git",
+  "requires": {
+    "modes": ["soc", "sbc"]
+  },
+  "note": "Works with Stock Qidi Box firmware over USB (no DFU flash needed). Includes HappyScreen dryer & calibration pages."
+}
